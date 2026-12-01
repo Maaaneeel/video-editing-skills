@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion graphics no Remotion"
+  short_description: "Anime gráficos em sincronia com fala e gestos"
+  default_prompt: "Use $motion-graphics-remotion para animar os pontos-chave deste vídeo."

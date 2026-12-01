@@ -1,0 +1,87 @@
+{
+  "id": "gatos-e-caixas",
+  "estado": "lista_curta_para_previa_e_licenciamento",
+  "idiomaDoTexto": "en",
+  "titulo": "Top 5 Cats Who Took Boxes Seriously",
+  "formato": {
+    "canvas": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "fala": false,
+    "locucao": false
+  },
+  "duracaoAlvoMs": 24000,
+  "criterio": "A surpresa cresce da interação simples até a preferência pela embalagem.",
+  "montagem": "Abrir com caixa em movimento. Mostrar número em cada troca. Encerrar na reação da posição 1.",
+  "clips": [
+    {
+      "posicao": 5,
+      "fonte": "https://viralhog.com/watch/file/395920770",
+      "estadoDeUso": "cotacao_pendente",
+      "arquivo": null,
+      "entradaFonteMs": null,
+      "saidaFonteMs": null,
+      "inicioEpisodioMs": 0,
+      "fimEpisodioMs": 3800,
+      "acaoProcurada": "Gato empurra caixas; buscar início já com a caixa se movendo.",
+      "rotuloOpcional": "Box Delivery",
+      "som": "Preservar ambiente autorizado sem fala, ou silenciar e pontuar a ação com áudio licenciado."
+    },
+    {
+      "posicao": 4,
+      "fonte": "https://viralhog.com/watch/file/291200987",
+      "estadoDeUso": "cotacao_pendente",
+      "arquivo": null,
+      "entradaFonteMs": null,
+      "saidaFonteMs": null,
+      "inicioEpisodioMs": 3800,
+      "fimEpisodioMs": 8500,
+      "acaoProcurada": "Gato insiste em ocupar uma caixa pequena; manter o gesto de tentar caber e a reação.",
+      "rotuloOpcional": "It Fits",
+      "som": "Preservar ambiente autorizado sem fala, ou silenciar e pontuar a ação com áudio licenciado."
+    },
+    {
+      "posicao": 3,
+      "fonte": "https://viralhog.com/watch/file/396243985",
+      "estadoDeUso": "cotacao_pendente",
+      "arquivo": null,
+      "entradaFonteMs": null,
+      "saidaFonteMs": null,
+      "inicioEpisodioMs": 8500,
+      "fimEpisodioMs": 13200,
+      "acaoProcurada": "Pata move a caixa; começar com a caixa se movendo e guardar o instante da revelação.",
+      "rotuloOpcional": "Moving Day",
+      "som": "Preservar ambiente autorizado sem fala, ou silenciar e pontuar a ação com áudio licenciado."
+    },
+    {
+      "posicao": 2,
+      "fonte": "https://viralhog.com/watch/file/395934569",
+      "estadoDeUso": "cotacao_pendente",
+      "arquivo": null,
+      "entradaFonteMs": null,
+      "saidaFonteMs": null,
+      "inicioEpisodioMs": 13200,
+      "fimEpisodioMs": 17700,
+      "acaoProcurada": "Vista de dentro da caixa. Manter o momento em que a pata aparece pelo furo.",
+      "rotuloOpcional": "Box POV",
+      "som": "Preservar ambiente autorizado sem fala, ou silenciar e pontuar a ação com áudio licenciado."
+    },
+    {
+      "posicao": 1,
+      "fonte": "https://viralhog.com/watch/file/396280334",
+      "estadoDeUso": "cotacao_pendente",
+      "arquivo": null,
+      "entradaFonteMs": null,
+      "saidaFonteMs": null,
+      "inicioEpisodioMs": 17700,
+      "fimEpisodioMs": 24000,
+      "acaoProcurada": "Gato prefere o papelão; conferir se a prévia mostra a escolha de modo legível.",
+      "rotuloOpcional": "The Real Gift",
+      "som": "Preservar ambiente autorizado sem fala, ou silenciar e pontuar a ação com áudio licenciado."
+    }
+  ],
+  "comentarioRascunho": "Your cat gets a new bed. Are they sleeping in the bed or the box?",
+  "conferencia": "Duração e ordem provisórias. Confirme os cinco candidatos na prévia, no mudo, e valide os direitos antes da versão de publicação."
+}

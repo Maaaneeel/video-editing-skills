@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edição de vídeo falado no Remotion"
+  short_description: "Edite fala, cortes, legendas e som no Remotion"
+  default_prompt: "Use $edicao-video-falado-remotion para montar este vídeo falado e conferir a exportação."

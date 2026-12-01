@@ -1,0 +1,9 @@
+# Um Short por rodada
+
+1. Leia o histórico editorial em `video-projects/topfiveology/AVALIACOES.md` quando disponível. Priorize preferência explícita do usuário, depois resultados do Studio e comparações com os principais Shorts. Trate hipóteses como hipóteses.
+2. Escolha uma mudança principal para a rodada e uma referência comparável. Comece pelo próprio canal e use os outros canais para conferir um aspecto específico, como tempo até a primeira graça ou áudio captado junto da ação. Se a seleção for o problema, procure cenas espontâneas no TikTok e rastreie os originais autorizados.
+3. Antes do render, veja cada candidato em tela pequena. Priorize reações engraçadas ou fofas. Confira se o primeiro quadro já coloca a ação perto do auge, se há suspense até a resolução e se o áudio preserva os miadinhos da cena quando houver. O que acontece precisa ser claro e valer o corte. Ouça o áudio original. Um clipe que só ajuda a completar o número cinco pede uma busca melhor. Use clipes de origem rastreável. Mantenha o som da cena e a identidade visual já aprovada.
+4. Gere um MP4 e entregue para assistir. Ofereça um retorno leve. “Qual clipe funcionou? Em que posição ou segundo você perderia o interesse?” Aceite comentário livre, sem exigir formulário. Guarde marcações de tempo quando o usuário as der. Curva do Studio é evidência complementar quando houver publicação.
+5. Registre a avaliação literal ou resumida sem acrescentar causas que o usuário não apontou. Em feedback de edição, como áudio ou ordem, ajuste a mesma versão. Em feedback de material, troque os clipes afetados. Entregue uma única nova versão por rodada. Antes de começar outro Short, aguarde a avaliação ou o pedido explícito para avançar.
+
+No histórico, registre o link do MP4, referência e mudança testada, retorno do usuário e decisão para a próxima rodada. Uma avaliação de ritmo orienta a próxima edição. Dados de audiência só passam a existir quando a audiência assiste.

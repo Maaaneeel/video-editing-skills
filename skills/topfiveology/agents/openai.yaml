@@ -1,0 +1,4 @@
+interface:
+  display_name: "TopFiveology"
+  short_description: "Encontre cinco clipes e gere um Short sem fala"
+  default_prompt: "Use $topfiveology para encontrar cinco clipes liberados sobre esta pauta e gerar o Short sem fala em MP4."
