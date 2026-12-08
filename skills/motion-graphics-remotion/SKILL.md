@@ -7,6 +7,12 @@ description: Crie motion graphics editáveis no Remotion para vídeos falados. U
 
 Parta da edição em uso e das palavras ou ações que o usuário quer destacar. Em cada trecho, decida o que o gráfico precisa fazer. Um título nomeia uma ideia, uma ilustração demonstra um conceito e um sinal de confirmação conclui uma ação.
 
+## Identidade visual e quantidade de motion
+
+Preserve fontes, cores, fundos e transições que o usuário escolheu antes de aumentar a dinâmica. “Cenários e personagens móveis” pede ações entre peças independentes: montagem, deslocamento, reação, articulação e contato. Zoom em uma ilustração inteira não substitui essas ações. Prefira um fundo estável com elementos que entram e interagem quando essa for a referência escolhida.
+
+A preferência por motion numa história não autoriza preencher a oração ou outro trecho de repouso. Respeite o plano contínuo e a quantidade de elementos definidos para cada trecho. Para Bora Orar/Vitória, leia [papel, verde, gestos e interações](references/vitoria-papel-e-interacoes.md) antes de reutilizar a direção visual.
+
 ## Referências servem apenas para análise
 
 - Em recriações, é proibido reaproveitar qualquer mídia do vídeo usado como referência. Isso inclui frames inteiros, regiões de frames, recortes com alfa, fundos limpos por inpainting, elementos extraídos e qualquer faixa ou trecho de áudio. A regra vale também para revisões de projetos já montados e quando o motor de render muda.
